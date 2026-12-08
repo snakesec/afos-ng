@@ -54,3 +54,12 @@
   repo_url: github.com/snakesec/micro
   original_repo_url: github.com/zyedidia/micro
   min_andrax: 2001
+- name: bleedstack
+  version: 0.0.1
+  description: ANDRAX-NG Android Bluetooth Overlay
+  categories:
+  - System
+  - Wireless Hacking
+  repo_url: github.com/snakesec/bleedstack
+  original_repo_url: github.com/snakesec/bleedstack
+  min_andrax: 2001

@@ -74,9 +74,14 @@ def main():
         icon_source_path = os.path.join(target_dir, icon_filename)
         if os.path.exists(icon_source_path):
             os.makedirs(GENERAL_ICON_DIR, exist_ok=True)
-            icon_dest_path = os.path.join(GENERAL_ICON_DIR, icon_filename)
-            shutil.copy2(icon_source_path, icon_dest_path)
-            print(f"{tool_name} icon copied to: {icon_dest_path}")
+
+            for filename in os.listdir(target_dir):
+                if filename.lower().endswith(".webp"):
+                    webp_source_path = os.path.join(target_dir, filename)
+                    if os.path.isfile(webp_source_path):
+                        webp_dest_path = os.path.join(GENERAL_ICON_DIR, filename)
+                        shutil.copy2(webp_source_path, webp_dest_path)
+                        print(f"Copied .webp file to: {webp_dest_path}")
         else:
             print(f"Error: Icon file '{icon_filename}' specified in YAML was not found in '{target_dir}'.")
             sys.exit(1)

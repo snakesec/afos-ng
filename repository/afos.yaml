@@ -55,7 +55,7 @@
   original_repo_url: github.com/zyedidia/micro
   min_andrax: 2001
 - name: bleedstack
-  version: 0.0.1-1
+  version: 0.0.1-2
   description: ANDRAX-NG Android Bluetooth Overlay
   categories:
   - System
